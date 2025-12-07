@@ -205,7 +205,7 @@ function ResultDetailsContent() {
                         {detail.correct ? "Correct" : "Wrong"}
                       </span>
                     </div>
-                    {(detail.events?.copy || detail.events?.paste || detail.events?.changedTab || detail.events?.blur) &&
+                    {(!!detail.events?.copy || !!detail.events?.paste || !!detail.events?.changedTab || !!detail.events?.blur) &&
                       <>
                         <hr className="opacity-50 my-2"/>
                         <p className="text-sm font-semibold uppercase  text-slate-50">
