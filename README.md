@@ -55,4 +55,10 @@ Open the app in your browser at http://localhost:3000.
 
 - Records the **event type, question number, and number of occurrences** per question.
 
+## Deployed on a temporary server
 
+I also deployed it on a temporary server. You can view it here: http://195.35.7.181:3000
+
+Here's a "code" of the sample quiz I made: 2225
+
+Just click "Take Quiz" and enter the code.
